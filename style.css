@@ -213,3 +213,26 @@ body.light-mode .availability {
     margin-left: auto;
     margin-right: 18px;
 }
+
+/* LIGHT MODE - PROFILE CARD TEXT FIX */
+
+body.light-mode .card {
+    background: linear-gradient(145deg, #17141f, #0b0c11);
+    border-color: #383244;
+}
+
+body.light-mode .card h3,
+body.light-mode .card .stats b {
+    color: #F5F5F7;
+}
+
+body.light-mode .card-top span,
+body.light-mode .card > p,
+body.light-mode .card .stats span,
+body.light-mode .card-bottom {
+    color: #A6A7B3;
+}
+
+body.light-mode .card-bottom > b {
+    color: #A6A7B3;
+}
