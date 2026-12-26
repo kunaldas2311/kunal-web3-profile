@@ -96,5 +96,42 @@
 </main>
 
 <footer><span><b>KUNAL.</b> · @kunaldas2311</span><span>WEB3 COMMUNITY PROFILE · 2026</span></footer>
+<script>
+const themeToggle = document.getElementById("themeToggle");
+const savedTheme = localStorage.getItem("portfolio-theme");
+
+if (savedTheme === "light") {
+    document.body.classList.add("light-mode");
+}
+
+function updateToggle() {
+    if (!themeToggle) return;
+
+    const isLight = document.body.classList.contains("light-mode");
+
+    themeToggle.querySelector(".toggle-icon").textContent =
+        isLight ? "☀" : "☾";
+
+    themeToggle.querySelector(".toggle-text").textContent =
+        isLight ? "Light" : "Dark";
+}
+
+updateToggle();
+
+if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("light-mode");
+
+        const isLight = document.body.classList.contains("light-mode");
+
+        localStorage.setItem(
+            "portfolio-theme",
+            isLight ? "light" : "dark"
+        );
+
+        updateToggle();
+    });
+}
+</script>
 </body>
 </html>
