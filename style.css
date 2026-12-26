@@ -271,3 +271,36 @@ body.light-mode .card .stats {
 body.light-mode .card-bottom {
     border-color: #E4DDED;
 }
+
+/* LIGHT MODE - PROFILE CARD */
+
+body.light-mode .visual .card {
+    background: linear-gradient(145deg, #FFFFFF, #F1EDFA);
+    border: 1px solid #DED6EF;
+    box-shadow: 0 25px 65px rgba(80, 55, 130, 0.12);
+}
+
+body.light-mode .visual .card h3 {
+    color: #252333;
+}
+
+body.light-mode .visual .card-top span,
+body.light-mode .visual .card > p,
+body.light-mode .visual .card .stats span,
+body.light-mode .visual .card-bottom {
+    color: #777386;
+}
+
+body.light-mode .visual .card-top b {
+    color: #7956D8;
+    border-color: #CFC1F0;
+}
+
+body.light-mode .visual .card .stats b {
+    color: #252333;
+}
+
+body.light-mode .visual .card .stats,
+body.light-mode .visual .card .card-bottom {
+    border-color: #E4DDED;
+}
