@@ -1483,3 +1483,10 @@ body.light-mode .visual .card .stats,
 body.light-mode .visual .card .card-bottom {
     border-color: #E4DDED;
 }
+
+/* FIX: ALL CAPABILITY CARDS SAME IN LIGHT MODE */
+body.light-mode .cards article,
+body.light-mode .cards article.hot {
+    background: #FFFFFF;
+    border-color: #E8E5EF;
+}
