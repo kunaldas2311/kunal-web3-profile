@@ -29,3 +29,181 @@
     letter-spacing: 1.6px;
     white-space: nowrap;
 }
+
+
+/* ANIMATED THEME TOGGLE */
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 13px;
+    border: 1px solid #393247;
+    border-radius: 30px;
+    background: #171421;
+    color: #e8e3f5;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 10px;
+    transition: all 0.35s ease;
+}
+
+.theme-toggle:hover {
+    border-color: #a18aff;
+    box-shadow: 0 0 18px #a18aff30;
+    transform: translateY(-2px);
+}
+
+.toggle-icon {
+    display: inline-block;
+    font-size: 17px;
+    color: #b49cff;
+    transition: transform 0.45s ease;
+}
+
+.theme-toggle:hover .toggle-icon {
+    transform: rotate(25deg);
+}
+
+.toggle-text {
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+@media (max-width: 800px) {
+    .theme-toggle {
+        padding: 7px 10px;
+    }
+}
+
+/* =========================
+   LIGHT MODE COLOUR SYSTEM
+========================= */
+
+body.light-mode {
+    background: #F7F6FA;
+    color: #252333;
+}
+
+body.light-mode .stars {
+    opacity: 0.12;
+}
+
+body.light-mode .grid {
+    opacity: 0.18;
+}
+
+body.light-mode .orb {
+    opacity: 0.12;
+}
+
+body.light-mode header {
+    background: rgba(247, 246, 250, 0.88);
+    border-bottom: 1px solid #E8E5EF;
+}
+
+body.light-mode .brand,
+body.light-mode nav a {
+    color: #252333;
+}
+
+body.light-mode nav a:hover {
+    color: #7956D8;
+}
+
+body.light-mode .theme-toggle {
+    background: #FFFFFF;
+    color: #252333;
+    border-color: #DED9E9;
+}
+
+body.light-mode .toggle-icon {
+    color: #7956D8;
+}
+
+body.light-mode .handle,
+body.light-mode .section-title small {
+    color: #777386;
+}
+
+body.light-mode .hero h1,
+body.light-mode .hero h2,
+body.light-mode .section-title h2,
+body.light-mode .about,
+body.light-mode .cards article h3,
+body.light-mode .skill span,
+body.light-mode .project h3,
+body.light-mode footer {
+    color: #252333;
+}
+
+body.light-mode .lead,
+body.light-mode .about p,
+body.light-mode .cards article p,
+body.light-mode .project p {
+    color: #686577;
+}
+
+body.light-mode .quote,
+body.light-mode .cards article,
+body.light-mode .skillbox,
+body.light-mode .project {
+    background: #FFFFFF;
+    border-color: #E8E5EF;
+    box-shadow: 0 8px 30px rgba(40, 30, 70, 0.05);
+}
+
+body.light-mode .cards article.hot {
+    background: #F0EBFC;
+    border-color: #D9CDF7;
+}
+
+body.light-mode .cards article .icon,
+body.light-mode .section-title > span,
+body.light-mode .skill b {
+    color: #7956D8;
+}
+
+body.light-mode .chips span {
+    background: #EEEAF7;
+    border-color: #DED6EF;
+    color: #55447D;
+}
+
+body.light-mode .btn {
+    color: #51466C;
+    border-color: #DCD6E8;
+    background: #FFFFFF;
+}
+
+body.light-mode .btn.primary {
+    color: #FFFFFF;
+    background: #7956D8;
+    border-color: #7956D8;
+}
+
+body.light-mode .socials a {
+    color: #51466C;
+}
+
+body.light-mode footer {
+    border-color: #E8E5EF;
+}
+
+body.light-mode .contact {
+    background: linear-gradient(135deg, #EEEAF8, #F8F7FB);
+    color: #252333;
+}
+
+body.light-mode .contact h2,
+body.light-mode .contact p,
+body.light-mode .contact small {
+    color: #252333;
+}
+
+body.light-mode .contact h2 span {
+    color: #7956D8;
+}
+
+body.light-mode .availability {
+    color: #55447D;
+}
