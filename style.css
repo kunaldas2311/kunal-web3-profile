@@ -207,3 +207,9 @@ body.light-mode .contact h2 span {
 body.light-mode .availability {
     color: #55447D;
 }
+
+/* Move theme toggle towards availability */
+.theme-toggle {
+    margin-left: auto;
+    margin-right: 18px;
+}
