@@ -128,7 +128,7 @@ nav {
     display: flex;
     gap: 30px;
     position: absolute;
-    left: 50%;
+    left: 44%;
     transform: translateX(-50%);
 }
 
