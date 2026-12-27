@@ -1490,3 +1490,8 @@ body.light-mode .cards article.hot {
     background: #FFFFFF;
     border-color: #E8E5EF;
 }
+
+/* FIX HEADER NAVIGATION SPACING */
+nav {
+    margin-left: 32px;
+}
